@@ -18,6 +18,17 @@ from utils import (
     print_separator
 )
 
+    from utils import (
+    wait_for_internet,
+    get_mnemonic_settings,
+    generate_mnemonic,
+    generate_seed,
+    derive_addresses,
+    run_checks,
+    clear_console,
+    print_status,
+    print_separator
+)
 
 def main():
     # Step 1: Check for internet connection
